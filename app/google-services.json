@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "941755731449",
+    "project_id": "fir-loginapp-8e5cb",
+    "storage_bucket": "fir-loginapp-8e5cb.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:941755731449:android:6b1d5ff2a80be842aa4128",
+        "android_client_info": {
+          "package_name": "com.example.exp8"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCjHKKIm30ud7pxaJGODLTM-ZsafTt0Kbg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
